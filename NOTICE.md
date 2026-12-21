@@ -1,6 +1,11 @@
 # Provenance and licensing
 
-This research adaptation is distributed under copyleft-next 0.3.1; see
+All original TU102 source code, DMA/guard modules, host-side tests, benchmark
+code, documentation, and measured results authored in this repository are
+licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**
+(`SPDX-License-Identifier: LicenseRef-MITNC-1.0`); see
+[LICENSE-MITNC](LICENSE-MITNC). Material derived from upstream
+`xrip/cmp50hx-unlock` remains distributed under copyleft-next 0.3.1; see
 [LICENSE](LICENSE). Applicable upstream notices are retained below. Firmware
 inputs and dependencies retain their own licenses; this repository does not
 relicense or distribute NVIDIA firmware, graphics-card ROMs, Dell BIOS images,

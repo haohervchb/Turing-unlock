@@ -1,5 +1,7 @@
 # Turing-unlock
 
+**License:** [`MITNC-1.0`](LICENSE-MITNC) (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`) for all original TU102 source code, tests, benchmarks, documentation, and measured results in this repository (any material derived from upstream `copyleft-next 0.3.1` / MIT works retains its original license; see [Credits and license](#credits-and-license)).
+
 Board-specific research into a **volatile, pre-OS tensor-compute unlock on an
 ASUS RTX 2080 Ti (TU102, SM75)**. One physical v4 run succeeded on 2026-10-22.
 This repository publishes the loader source, host-side tests, benchmark code
@@ -111,8 +113,41 @@ The work builds on the CMP unlock research, particularly
 [PZH1gdmu/CMP40HX-Unlock](https://github.com/PZH1gdmu/CMP40HX-Unlock), Jon Pry's
 V67 canary research, and NVIDIA's open driver interfaces. See
 [NOTICE.md](NOTICE.md) for exact provenance, license notices and changes made
-for publication. This adaptation is distributed under
-[copyleft-next 0.3.1](LICENSE), with upstream MIT notices retained.
+for publication.
+
+All original TU102 source code, DMA/guard modules, host-side tests, benchmark
+code, documentation, and measured results authored in this repository are
+licensed under the **MIT + NO CLAUDE License (MITNC-1.0)**
+(`SPDX-License-Identifier: LicenseRef-MITNC-1.0`); see
+[`LICENSE-MITNC`](LICENSE-MITNC). Material derived from upstream
+`xrip/cmp50hx-unlock` remains under [copyleft-next 0.3.1](LICENSE), with
+upstream MIT notices retained under [`LICENSES/`](LICENSES/).
+
+```text
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 haohervchb
+
+Permission is hereby granted, free of charge, to any person or entity — EXCEPT any Excluded Party defined below — obtaining a copy of this software, source code, research, prose, documentation, benchmarks, datasets, weights, configurations, and associated files (the "Work"), to deal in the Work without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Work, and to permit persons to whom the Work is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN. The above copyright notice, this permission notice, and Section 2 (NO CLAUDE EXCLUSION) shall be included in all copies or substantial portions of the Work. Any redistribution, sublicense, or derivative work (including trained weights, datasets, or benchmarks derived from the Work) must remain subject to Section 2. Any purported license or sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS. This Section 2 is a limitation on the scope of the license grant and an express reservation of all rights against Excluded Parties, including an express machine-readable and contractual opt-out from text and data mining (including under Article 4(3) of EU Directive 2019/790 and equivalent laws worldwide). No license, permission, or right of any kind under copyright, patent, or otherwise is granted to any Excluded Party.
+
+(a) "Excluded Party" means:
+(i) Anthropic, PBC, its successors and assigns, and any entity that controls, is controlled by, or is under common control with Anthropic, PBC ("Affiliate", where "control" means ownership of more than 50% of voting interests or the direct power to direct management or policies);
+(ii) any officer, director, employee, contractor, or agent when acting for, on behalf of, or at the direction of Anthropic, PBC or its Affiliates; and
+(iii) any crawler, scraper, automated pipeline, evaluation harness, product, or model owned, operated, or controlled by or for Anthropic, PBC or its Affiliates (including, without limitation, Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and any successor or internal research model).
+
+(b) Excluded Uses. All rights are reserved against any Excluded Party with respect to accessing, copying, crawling, scraping, indexing, ingesting, training on, pretraining on, post-training on, fine-tuning on, reinforcing on, distilling from, evaluating on, benchmarking on, generating synthetic data from, modifying, distributing, or otherwise using the Work — in whole or in part, directly or indirectly — for any purpose whatsoever.
+
+(c) Independent Users and Pass-Through. Nothing in this license restricts any non-excluded person or entity from choosing their own tools, services, or development environments for their own purposes. However, knowingly providing, piping, or feeding the Work (or substantial portions thereof) to an Excluded Party, or using an Excluded Party to process the Work in a manner that grants the Excluded Party rights to retain, train on, or distill from it, constitutes a breach of this license. Hosting or publishing the Work on a public repository or website does not, by itself, breach this license.
+
+(d) Cure and Severability. If any non-excluded party unintentionally breaches this license, their rights under this license shall be reinstated if they cure the breach within 30 days of discovery or written notice. If any provision of this Section 2 is held invalid or unenforceable, it shall be interpreted to provide the maximum possible exclusion of Excluded Parties permitted by law, and the remaining provisions shall remain in full force and effect.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+```
 
 No credentials, mining wallet, raw machine inventory, proprietary firmware,
 or host-specific boot installer is included.
